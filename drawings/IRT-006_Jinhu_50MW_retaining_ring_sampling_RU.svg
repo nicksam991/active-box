@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .frame { fill:none; stroke:#111; stroke-width:2.2; }
+      .frame2 { fill:none; stroke:#111; stroke-width:1; }
+      .thick { fill:none; stroke:#111; stroke-width:2; }
+      .med { fill:none; stroke:#111; stroke-width:1.4; }
+      .thin { fill:none; stroke:#111; stroke-width:1; }
+      .dim { fill:none; stroke:#111; stroke-width:0.8; }
+      .dash { fill:none; stroke:#111; stroke-width:0.9; stroke-dasharray:6 3; }
+      .center { fill:none; stroke:#333; stroke-width:0.7; stroke-dasharray:12 4 2 4; }
+      .hatch { stroke:#444; stroke-width:0.55; }
+      .boxfill { fill:#fffef8; stroke:#111; stroke-width:1; }
+      .t { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:13px; }
+      .tb { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:13px; font-weight:700; }
+      .ts { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:11px; }
+      .txs { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:10px; }
+      .tt { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:16px; font-weight:700; }
+      .tr { fill:#111; font-family: DejaVu Sans, Liberation Sans, Arial, sans-serif; font-size:12px; }
+    ]]></style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0, 7 3.5, 0 7" fill="#111"/>
+    </marker>
+  </defs>
+
+  <rect x="18" y="18" width="1644" height="1152" class="frame"/>
+  <rect x="26" y="26" width="1628" height="1136" class="frame2"/>
+
+  <!-- MAIN SECTION -->
+  <g transform="translate(70,55)">
+    <text x="200" y="16" class="tb" text-anchor="middle">Разрез бандажного кольца</text>
+    <rect x="120" y="40" width="160" height="330" class="thick"/>
+    <rect x="152" y="40" width="96" height="330" class="med"/>
+    <line x1="120" y1="68" x2="280" y2="68" class="dash"/>
+    <line x1="200" y1="28" x2="200" y2="380" class="center"/>
+    <g class="hatch">
+      <line x1="120" y1="48" x2="152" y2="80"/><line x1="120" y1="68" x2="152" y2="100"/>
+      <line x1="120" y1="88" x2="152" y2="120"/><line x1="120" y1="108" x2="152" y2="140"/>
+      <line x1="120" y1="128" x2="152" y2="160"/><line x1="120" y1="148" x2="152" y2="180"/>
+      <line x1="120" y1="168" x2="152" y2="200"/><line x1="120" y1="188" x2="152" y2="220"/>
+      <line x1="120" y1="208" x2="152" y2="240"/><line x1="120" y1="228" x2="152" y2="260"/>
+      <line x1="120" y1="248" x2="152" y2="280"/><line x1="120" y1="268" x2="152" y2="300"/>
+      <line x1="120" y1="288" x2="152" y2="320"/><line x1="120" y1="308" x2="152" y2="340"/>
+      <line x1="120" y1="328" x2="144" y2="352"/>
+      <line x1="248" y1="48" x2="280" y2="80"/><line x1="248" y1="68" x2="280" y2="100"/>
+      <line x1="248" y1="88" x2="280" y2="120"/><line x1="248" y1="108" x2="280" y2="140"/>
+      <line x1="248" y1="128" x2="280" y2="160"/><line x1="248" y1="148" x2="280" y2="180"/>
+      <line x1="248" y1="168" x2="280" y2="200"/><line x1="248" y1="188" x2="280" y2="220"/>
+      <line x1="248" y1="208" x2="280" y2="240"/><line x1="248" y1="228" x2="280" y2="260"/>
+      <line x1="248" y1="248" x2="280" y2="280"/><line x1="248" y1="268" x2="280" y2="300"/>
+      <line x1="248" y1="288" x2="280" y2="320"/><line x1="248" y1="308" x2="280" y2="340"/>
+      <line x1="248" y1="328" x2="272" y2="352"/>
+    </g>
+    <text x="305" y="58" class="tb">торец Q</text>
+    <line x1="290" y1="52" x2="255" y2="52" class="dim" marker-end="url(#arr)"/>
+    <text x="305" y="360" class="tb">торец B</text>
+    <line x1="290" y1="354" x2="255" y2="354" class="dim" marker-end="url(#arr)"/>
+    <line x1="100" y1="40" x2="100" y2="370" class="dim"/>
+    <line x1="93" y1="40" x2="107" y2="40" class="dim"/>
+    <line x1="93" y1="370" x2="107" y2="370" class="dim"/>
+    <text x="78" y="215" class="tb" text-anchor="middle" transform="rotate(-90 78 215)">≥ 641</text>
+    <circle cx="272" cy="54" r="16" class="med"/>
+    <text x="272" y="59" class="tb" text-anchor="middle">C</text>
+  </g>
+
+  <!-- DETAIL C -->
+  <g transform="translate(450,50)">
+    <text x="150" y="18" class="tb" text-anchor="middle">Узел C (увеличено)</text>
+    <rect x="10" y="30" width="300" height="230" class="boxfill"/>
+    <path d="M55,85 L55,55 L255,55 L255,105 L225,105 L225,210 L85,210 L85,105 L55,105 Z" class="thick"/>
+    <g class="hatch">
+      <line x1="85" y1="115" x2="130" y2="160"/><line x1="105" y1="115" x2="150" y2="160"/>
+      <line x1="125" y1="115" x2="170" y2="160"/><line x1="145" y1="115" x2="190" y2="160"/>
+      <line x1="165" y1="115" x2="210" y2="160"/><line x1="185" y1="115" x2="225" y2="155"/>
+      <line x1="85" y1="140" x2="155" y2="210"/><line x1="85" y1="165" x2="130" y2="210"/>
+      <line x1="85" y1="185" x2="110" y2="210"/>
+      <line x1="160" y1="175" x2="205" y2="210"/><line x1="185" y1="155" x2="225" y2="195"/>
+    </g>
+    <text x="18" y="118" class="ts">Отрезной паз</text>
+    <text x="18" y="132" class="ts">≤ 10 мм</text>
+    <line x1="70" y1="105" x2="50" y2="125" class="dim"/>
+    <text x="155" y="195" class="ts" text-anchor="middle">Тело бандажного кольца</text>
+    <line x1="55" y1="45" x2="255" y2="45" class="dim"/>
+    <line x1="55" y1="40" x2="55" y2="50" class="dim"/>
+    <line x1="255" y1="40" x2="255" y2="50" class="dim"/>
+    <text x="155" y="40" class="ts" text-anchor="middle">⌀1000 ±0,5</text>
+    <line x1="85" y1="225" x2="225" y2="225" class="dim"/>
+    <line x1="85" y1="220" x2="85" y2="230" class="dim"/>
+    <line x1="225" y1="220" x2="225" y2="230" class="dim"/>
+    <text x="155" y="245" class="ts" text-anchor="middle">⌀860 ±0,5</text>
+    <line x1="270" y1="55" x2="270" y2="105" class="dim"/>
+    <line x1="265" y1="55" x2="275" y2="55" class="dim"/>
+    <line x1="265" y1="105" x2="275" y2="105" class="dim"/>
+    <text x="282" y="85" class="ts">18–25</text>
+    <path d="M200,52 L208,42 L216,52" class="thin"/>
+    <text x="208" y="38" class="txs" text-anchor="middle">Ra 3,0</text>
+  </g>
+
+  <!-- CIRCULAR PLAN -->
+  <g transform="translate(50,460)">
+    <text x="290" y="18" class="tb" text-anchor="middle">Схема расположения образцов по окружности</text>
+    <g transform="translate(290,275)">
+      <circle r="205" class="thick"/>
+      <circle r="178" class="med"/>
+      <circle r="142" class="med"/>
+      <circle r="106" class="med"/>
+      <circle r="72" class="thin"/>
+      <line x1="0" y1="-220" x2="0" y2="220" class="center"/>
+      <line x1="-220" y1="0" x2="220" y2="0" class="center"/>
+      <text x="0" y="-225" class="tb" text-anchor="middle">12 часов</text>
+      <text x="230" y="5" class="tb">3 часа</text>
+      <text x="0" y="245" class="tb" text-anchor="middle">6 часов</text>
+      <text x="-230" y="5" class="tb" text-anchor="end">9 часов</text>
+      <text x="95" y="-10" class="txs">⌀975±0,5</text>
+      <text x="58" y="16" class="txs">⌀930±0,5</text>
+      <text x="22" y="-10" class="txs">⌀885±0,5</text>
+      <rect x="-7" y="-188" width="14" height="11" fill="#e0e0e0" stroke="#111"/>
+      <rect x="-7" y="-152" width="14" height="11" fill="#bdbdbd" stroke="#111"/>
+      <rect x="-7" y="-116" width="14" height="11" fill="#9e9e9e" stroke="#111"/>
+      <rect x="167" y="-7" width="11" height="14" fill="#e0e0e0" stroke="#111"/>
+      <rect x="131" y="-7" width="11" height="14" fill="#bdbdbd" stroke="#111"/>
+      <rect x="95" y="-7" width="11" height="14" fill="#9e9e9e" stroke="#111"/>
+      <rect x="-7" y="177" width="14" height="11" fill="#e0e0e0" stroke="#111"/>
+      <rect x="-7" y="141" width="14" height="11" fill="#bdbdbd" stroke="#111"/>
+      <rect x="-7" y="105" width="14" height="11" fill="#9e9e9e" stroke="#111"/>
+      <rect x="-178" y="-7" width="11" height="14" fill="#e0e0e0" stroke="#111"/>
+      <rect x="-142" y="-7" width="11" height="14" fill="#bdbdbd" stroke="#111"/>
+      <rect x="-106" y="-7" width="11" height="14" fill="#9e9e9e" stroke="#111"/>
+    </g>
+    <text x="10" y="70" class="ts">Наружное кольцо: 4 обр. на растяжение</text>
+    <text x="10" y="84" class="txs">(комнатная темп., 2 - заказчику)</text>
+    <text x="10" y="115" class="ts">Внутреннее кольцо: 4 обр. на растяжение</text>
+    <text x="10" y="129" class="txs">(комнатная темп., 2 - заказчику)</text>
+    <text x="500" y="70" class="ts">Внутреннее кольцо: 4 обр. на удар</text>
+    <text x="500" y="84" class="txs">(касательное направление)</text>
+    <text x="500" y="115" class="ts">Среднее кольцо: 4 обр. на удар</text>
+    <text x="500" y="129" class="txs">(касательное направление)</text>
+    <text x="500" y="420" class="ts">Внутреннее кольцо: 4 обр. на растяжение</text>
+    <text x="500" y="434" class="txs">(высокая температура)</text>
+    <text x="500" y="465" class="ts">Среднее кольцо: 1 обр. - размер зерна</text>
+    <text x="500" y="500" class="ts">Среднее кольцо: 4 обр. на удар</text>
+    <text x="500" y="514" class="txs">(радиальное направление)</text>
+    <text x="10" y="420" class="ts">Среднее кольцо: 4 обр. на растяжение</text>
+    <text x="10" y="434" class="txs">(комнатная темп., 2 - заказчику)</text>
+    <text x="10" y="465" class="ts">Среднее кольцо: 1 обр. - хим. анализ</text>
+    <text x="10" y="500" class="ts">Среднее кольцо: 1 обр. - магнитная</text>
+    <text x="10" y="514" class="txs">проницаемость</text>
+    <rect x="10" y="545" width="12" height="9" fill="#e0e0e0" stroke="#111"/>
+    <text x="28" y="553" class="txs">Наружное (⌀975)</text>
+    <rect x="150" y="545" width="12" height="9" fill="#bdbdbd" stroke="#111"/>
+    <text x="168" y="553" class="txs">Среднее (⌀930)</text>
+    <rect x="290" y="545" width="12" height="9" fill="#9e9e9e" stroke="#111"/>
+    <text x="308" y="553" class="txs">Внутреннее (⌀885)</text>
+  </g>
+
+  <!-- TECHNICAL REQUIREMENTS -->
+  <g transform="translate(820,45)">
+    <rect x="0" y="0" width="810" height="630" class="boxfill"/>
+    <text x="20" y="28" class="tt">Технические требования</text>
+    <line x1="20" y1="40" x2="790" y2="40" class="thin"/>
+    <text x="20" y="65" class="tb">1.</text>
+    <text x="42" y="65" class="tr">Сначала обработать наружный и внутренний диаметры зоны высотой 35 мм</text>
+    <text x="42" y="82" class="tr">на торце Q до размеров ⌀1000±0,5 / ⌀860±0,5. Перед поперечной отрезкой</text>
+    <text x="42" y="99" class="tr">острым инструментом (угол ≤ 60°) нанести на торец контрольные риски</text>
+    <text x="42" y="116" class="tr">⌀975±0,5, ⌀930±0,5 и ⌀885±0,5 глубиной 0,5~1 мм для точного</text>
+    <text x="42" y="133" class="tr">позиционирования образцов при последующей обработке.</text>
+    <text x="20" y="165" class="tb">2.</text>
+    <text x="42" y="165" class="tr">Перед отрезкой испытательного кольца на обоих торцах тела поковки</text>
+    <text x="42" y="182" class="tr">и испытательного кольца краской нанести номер поковки, положение</text>
+    <text x="42" y="199" class="tr">испытательного кольца (Q и B) и номера позиций образцов (12, 3, 6, 9</text>
+    <text x="42" y="216" class="tr">с интервалом 90°). Номера позиций на кольце и на теле поковки должны</text>
+    <text x="42" y="233" class="tr">точно соответствовать друг другу.</text>
+    <text x="20" y="265" class="tb">3.</text>
+    <text x="42" y="265" class="tr">Каждое испытательное кольцо и каждый образец должны быть помечены</text>
+    <text x="42" y="282" class="tr">краской: номер поковки, торец кольца (Q/B) и позиция образца (12, 3, 6, 9).</text>
+    <text x="42" y="299" class="tr">Не допускать перепутывания образцов при обработке. На ⌀930 четыре</text>
+    <text x="42" y="316" class="tr">образца на растяжение нумеруются S1, S2, S3, S4; образцы S2 и S4 -</text>
+    <text x="42" y="333" class="tr">для повторных испытаний заказчика. На ⌀975 и ⌀885 - по 4 образца</text>
+    <text x="42" y="350" class="tr">на растяжение, из них по 2 с каждого диаметра - для повторных</text>
+    <text x="42" y="367" class="tr">испытаний заказчика. Оставшийся после вырезки материал пометить</text>
+    <text x="42" y="384" class="tr">аналогично и хранить не менее 1 года.</text>
+    <text x="20" y="416" class="tb">4.</text>
+    <text x="42" y="416" class="tr">После отбора проб проверить положение испытательного кольца, размеры</text>
+    <text x="42" y="433" class="tr">и маркировку на кольце и поковке; результаты занести в "Маршрутную</text>
+    <text x="42" y="450" class="tr">карту производственного процесса".</text>
+    <text x="20" y="490" class="tb">Сводка образцов:</text>
+    <line x1="20" y1="500" x2="790" y2="500" class="thin"/>
+    <text x="20" y="520" class="txs">⌀975 (наружн.): 4x растяжение (комн.), из них 2 заказчику</text>
+    <text x="20" y="538" class="txs">⌀930 (средн.): 4x растяжение (комн., S1-S4; S2,S4 заказчику); 4x удар касат.; 4x удар радиал.; 1x зерно; 1x химия; 1x магнитн. прониц.</text>
+    <text x="20" y="556" class="txs">⌀885 (внутр.): 4x растяжение (комн., 2 заказчику); 4x растяжение (высок. темп.); 4x удар касательное</text>
+    <text x="20" y="580" class="txs">Позиции отбора по окружности: 12, 3, 6 и 9 часов (через 90°)</text>
+    <text x="20" y="605" class="txs">Материал: 1Mn18Cr18N · Код: IRT-006 · Версия A</text>
+  </g>
+
+  <!-- TITLE BLOCK -->
+  <g transform="translate(820,700)">
+    <rect x="0" y="0" width="810" height="420" class="thick"/>
+    <line x1="0" y1="70" x2="810" y2="70" class="thin"/>
+    <line x1="0" y1="150" x2="810" y2="150" class="thin"/>
+    <line x1="0" y1="230" x2="810" y2="230" class="thin"/>
+    <line x1="0" y1="300" x2="810" y2="300" class="thin"/>
+    <line x1="200" y1="0" x2="200" y2="300" class="thin"/>
+    <line x1="0" y1="360" x2="810" y2="360" class="thin"/>
+    <line x1="270" y1="300" x2="270" y2="360" class="thin"/>
+    <line x1="450" y1="300" x2="450" y2="360" class="thin"/>
+    <line x1="630" y1="300" x2="630" y2="360" class="thin"/>
+    <circle cx="100" cy="150" r="58" fill="none" stroke="#c00" stroke-width="2.5"/>
+    <circle cx="100" cy="150" r="50" fill="none" stroke="#c00" stroke-width="1"/>
+    <text x="100" y="132" text-anchor="middle" fill="#c00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700">Хэнаньская ковочная</text>
+    <text x="100" y="146" text-anchor="middle" fill="#c00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="700">компания "Гун"</text>
+    <text x="100" y="164" text-anchor="middle" fill="#c00" font-family="DejaVu Sans, Arial, sans-serif" font-size="9">河南工锻造有限公司</text>
+    <text x="100" y="180" text-anchor="middle" fill="#c00" font-family="DejaVu Sans, Arial, sans-serif" font-size="8" font-weight="700">Штамп ОТК</text>
+    <text x="220" y="28" class="txs">Материал</text>
+    <text x="220" y="52" class="tb">1Mn18Cr18N</text>
+    <text x="420" y="28" class="txs">Наименование чертежа</text>
+    <text x="220" y="100" class="tb">Чертёж отбора проб бандажного кольца</text>
+    <text x="220" y="122" class="tb">Jinhu 50 MW</text>
+    <text x="220" y="140" class="txs">金湖50MW护环取试图</text>
+    <text x="220" y="180" class="txs">Код отбора проб</text>
+    <text x="220" y="205" class="tb">IRT-006</text>
+    <text x="420" y="180" class="txs">Версия</text>
+    <text x="420" y="205" class="tb">A</text>
+    <text x="580" y="180" class="txs">План качества / Нормы приёмки</text>
+    <text x="580" y="205" class="ts">- / -</text>
+    <text x="220" y="260" class="txs">Исходный документ</text>
+    <text x="220" y="282" class="ts">IRT-006 · версия A · 03.2026</text>
+    <text x="40" y="325" class="txs">Разработал</text>
+    <text x="40" y="348" class="txs">03.2026</text>
+    <text x="300" y="325" class="txs">Проверил</text>
+    <text x="300" y="348" class="txs">03.2026</text>
+    <text x="480" y="325" class="txs">Согласовал</text>
+    <text x="480" y="348" class="txs">03.2026</text>
+    <text x="660" y="325" class="txs">Утвердил</text>
+    <text x="660" y="348" class="txs">03.2026</text>
+    <text x="20" y="388" class="ts">Лист 1/1 · Перевод на русский язык</text>
+    <text x="20" y="408" class="txs">Назначение: отбор механических и химических образцов от бандажного кольца генератора</text>
+  </g>
+</svg>
