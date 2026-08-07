@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate bilingual chemical composition analysis report as a Word document (no seal)."""
+"""Generate Russian chemical composition analysis report as a Word document (no seal)."""
 
 from pathlib import Path
 
@@ -131,26 +131,11 @@ def create_report(output_path: Path):
     run = p_no.add_run("JS2022062402A02")
     set_run_font(run, size=11)
 
-    # English title
-    p_en = doc.add_paragraph()
-    para_style(p_en, align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
-    run = p_en.add_run("Analysis report of chemical composition")
+    # Title
+    p_title = doc.add_paragraph()
+    para_style(p_title, align=WD_ALIGN_PARAGRAPH.CENTER, after=8)
+    run = p_title.add_run("Отчёт об анализе химического состава")
     set_run_font(run, size=16, bold=True)
-
-    # Chinese title
-    p_zh = doc.add_paragraph()
-    para_style(p_zh, align=WD_ALIGN_PARAGRAPH.CENTER, after=8)
-    run = p_zh.add_run("化学成分分析报告")
-    set_run_font(run, size=16, bold=True)
-
-    # ============================================================
-    # Unified main table: 10 columns (metadata uses merged groups of ~3.3)
-    # Layout matches the scanned form: metadata 3 cols, results 10 cols,
-    # conclusion/remarks full width, signatures 3 cols — one continuous border.
-    # ============================================================
-    # Total usable width ≈ 18.2 cm
-    # Metadata: cols 0-2 | 3-5 | 6-9  (approx thirds)
-    # Results: 10 equal columns
 
     n_cols = 10
     table = doc.add_table(rows=14, cols=n_cols)
@@ -169,13 +154,13 @@ def create_report(output_path: Path):
     c2 = merge_row_cells(r, 6, 9)
     set_cell_parts(
         c0,
-        [("委托单位(Client commission)：", False), ("东营工美机械", False)],
+        [("Заказчик: ", False), ("东营工美机械", False)],
         size=9,
     )
-    set_cell_parts(c1, [("炉号(Heat No.)：", False), ("021118", False)], size=9)
+    set_cell_parts(c1, [("Номер плавки: ", False), ("021118", False)], size=9)
     set_cell_parts(
         c2,
-        [("样品编号(Sample No.)：", False), ("2022J12061A01", False)],
+        [("Номер образца: ", False), ("2022J12061A01", False)],
         size=9,
     )
 
@@ -187,13 +172,13 @@ def create_report(output_path: Path):
     c2 = merge_row_cells(r, 6, 9)
     set_cell_parts(
         c0,
-        [("送样名称(Sample name)：", False), ("45#圆钢", False)],
+        [("Наименование образца: ", False), ("Круглый прокат 45#", False)],
         size=9,
     )
-    set_cell_parts(c1, [("牌号(Grade)：", False), ("—", False)], size=9)
+    set_cell_parts(c1, [("Марка: ", False), ("—", False)], size=9)
     set_cell_parts(
         c2,
-        [("仪器设备名称(Instrument name)：", False), ("ARL 直读仪", False)],
+        [("Прибор: ", False), ("Спектрометр ARL", False)],
         size=9,
     )
 
@@ -205,17 +190,17 @@ def create_report(output_path: Path):
     c2 = merge_row_cells(r, 6, 9)
     set_cell_parts(
         c0,
-        [("实验日期(Date requested)：", False), ("2022年06月24日", False)],
+        [("Дата испытания: ", False), ("24.06.2022", False)],
         size=9,
     )
     set_cell_parts(
         c1,
-        [("环境温度(Ambient temperature)：", False), ("25℃", False)],
+        [("Температура окр. среды: ", False), ("25℃", False)],
         size=9,
     )
     set_cell_parts(
         c2,
-        [("环境湿度(Environment Humidity)：", False), ("45%", False)],
+        [("Влажность окр. среды: ", False), ("45%", False)],
         size=9,
     )
 
@@ -225,7 +210,7 @@ def create_report(output_path: Path):
     hdr = merge_row_cells(r, 0, 9)
     set_cell_text(
         hdr,
-        "分析结果%(Analysis results)",
+        "Результаты анализа, %",
         size=11,
         bold=True,
         align=WD_ALIGN_PARAGRAPH.CENTER,
@@ -284,7 +269,7 @@ def create_report(output_path: Path):
     cell = merge_row_cells(r, 0, 9)
     set_cell_parts(
         cell,
-        [("结论(Conclusion)：", False), ("合格", True)],
+        [("Заключение: ", False), ("Годен", True)],
         size=10,
         before=4,
         after=4,
@@ -294,21 +279,16 @@ def create_report(output_path: Path):
     r = table.rows[12]
     set_row_height(r, 1.25)
     cell = merge_row_cells(r, 0, 9)
-    # Two paragraphs for remarks (Chinese + English note as on form)
-    clear_paragraph(cell.paragraphs[0])
-    p1 = cell.paragraphs[0]
-    para_style(p1, before=2, after=0)
-    for text, bold in [
-        ("备注(Remarks)：", False),
-        ("仅对送样负责。", False),
-    ]:
-        run = p1.add_run(text)
-        set_run_font(run, size=9, bold=bold)
-    p2 = cell.add_paragraph()
-    para_style(p2, before=0, after=2)
-    run = p2.add_run("(Responsible only for the sample)")
-    set_run_font(run, size=8, bold=False)
-    cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
+    set_cell_parts(
+        cell,
+        [
+            ("Примечание: ", False),
+            ("Ответственность только за предоставленный образец.", False),
+        ],
+        size=9,
+        before=4,
+        after=4,
+    )
 
     # --- Row 13: Signatures (NO red seal) ---
     r = table.rows[13]
@@ -316,12 +296,11 @@ def create_report(output_path: Path):
     s0 = merge_row_cells(r, 0, 2)
     s1 = merge_row_cells(r, 3, 5)
     s2 = merge_row_cells(r, 6, 9)
-    # Leave tester / reviewer blank for handwritten signatures as on original
-    set_cell_parts(s0, [("检测人(Tested by)：", False)], size=10, before=6, after=6)
-    set_cell_parts(s1, [("校对(Reviewed by)：", False)], size=10, before=6, after=6)
+    set_cell_parts(s0, [("Испытал: ", False)], size=10, before=6, after=6)
+    set_cell_parts(s1, [("Проверил: ", False)], size=10, before=6, after=6)
     set_cell_parts(
         s2,
-        [("审核人(Approved by)：", False), ("李林", False)],
+        [("Утвердил: ", False), ("Ли Линь", False)],
         size=10,
         before=6,
         after=6,
@@ -334,6 +313,6 @@ def create_report(output_path: Path):
 
 
 if __name__ == "__main__":
-    out = Path("/workspace/documents/JS2022062402A02_化学成分分析报告.docx")
+    out = Path("/workspace/documents/JS2022062402A02_Otchet_himicheskiy_sostav.docx")
     create_report(out)
-    create_report(Path("/opt/cursor/artifacts/JS2022062402A02_化学成分分析报告.docx"))
+    create_report(Path("/opt/cursor/artifacts/JS2022062402A02_Otchet_himicheskiy_sostav.docx"))
