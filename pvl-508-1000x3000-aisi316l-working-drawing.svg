@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/>
+    </marker>
+    <pattern id="mesh" width="44" height="24" patternUnits="userSpaceOnUse">
+      <path d="M22 0 L44 12 L22 24 L0 12 Z" fill="none" stroke="#555" stroke-width="1.1"/>
+    </pattern>
+    <style>
+      .thin { stroke:#111; stroke-width:1.4; fill:none; }
+      .med { stroke:#111; stroke-width:2.2; fill:none; }
+      .dim { stroke:#111; stroke-width:1.2; fill:none; marker-start:url(#arrow); marker-end:url(#arrow); }
+      .ext { stroke:#111; stroke-width:1; fill:none; }
+      .txt { font-family: Arial, Helvetica, sans-serif; fill:#111; font-size:24px; }
+      .small { font-family: Arial, Helvetica, sans-serif; fill:#111; font-size:18px; }
+      .tiny { font-family: Arial, Helvetica, sans-serif; fill:#111; font-size:15px; }
+      .title { font-family: Arial, Helvetica, sans-serif; fill:#111; font-size:30px; font-weight:bold; }
+      .metal { fill:#f8f8f8; stroke:#111; stroke-width:2.2; }
+    </style>
+  </defs>
+
+  <rect x="20" y="20" width="1560" height="1010" fill="#fff" stroke="#111" stroke-width="2"/>
+
+  <text x="70" y="70" class="title"> 01>G89 G5@B56: ;8AB ?@>A5G=>-2KBO6=>9 -508</text>
+  <text x="70" y="105" class="small">0B5@80;: AISI 316L / EN 1.4404, =5@6025NI0O AB0;L</text>
+  <text x="70" y="132" class="small">010@8B ;8AB0: 1000 x 3000 <<. A?>;=5=85: B8?>2>9 -508, @><18G5A:0O OG59:0.</text>
+
+  <!-- Main sheet view -->
+  <rect x="170" y="205" width="900" height="300" class="metal"/>
+  <rect x="170" y="205" width="900" height="300" fill="url(#mesh)" stroke="none"/>
+  <rect x="170" y="205" width="900" height="300" class="med"/>
+  <text x="520" y="365" class="txt">84 A25@EC</text>
+  <text x="455" y="397" class="small">!E5<0 OG55: CA;>2=0O, =5 2 <0AHB015</text>
+
+  <!-- Main dimensions -->
+  <line x1="170" y1="535" x2="170" y2="575" class="ext"/>
+  <line x1="1070" y1="535" x2="1070" y2="575" class="ext"/>
+  <line x1="170" y1="565" x2="1070" y2="565" class="dim"/>
+  <text x="570" y="555" class="txt">3000 <<</text>
+
+  <line x1="126" y1="205" x2="160" y2="205" class="ext"/>
+  <line x1="126" y1="505" x2="160" y2="505" class="ext"/>
+  <line x1="135" y1="205" x2="135" y2="505" class="dim"/>
+  <text x="70" y="365" class="txt" transform="rotate(-90 70 365)">1000 <<</text>
+
+  <!-- Side / thickness view -->
+  <text x="170" y="650" class="txt">84 A1>:C / 3010@8B=0O B>;I8=0</text>
+  <rect x="170" y="690" width="520" height="44" fill="#f6f6f6" stroke="#111" stroke-width="2"/>
+  <path d="M170 712 C210 672,250 752,290 712 C330 672,370 752,410 712 C450 672,490 752,530 712 C570 672,610 752,650 712 C670 692,680 702,690 712" class="thin"/>
+  <line x1="730" y1="690" x2="770" y2="690" class="ext"/>
+  <line x1="730" y1="734" x2="770" y2="734" class="ext"/>
+  <line x1="758" y1="690" x2="758" y2="734" class="dim"/>
+  <text x="785" y="719" class="txt">S = 16,8 <<</text>
+  <text x="170" y="772" class="small">t 8AE>4=>9 703>B>2:8 = 5 <<; ?>A;5 2KBO6:8 3010@8B=0O B>;I8=0 S >@85=B8@>2>G=> 16,8 <<.</text>
+
+  <!-- Cell detail -->
+  <text x="1145" y="190" class="txt">#75; : B8?>20O OG59:0 -508</text>
+  <rect x="1130" y="215" width="330" height="245" fill="#fafafa" stroke="#111" stroke-width="1.5"/>
+  <path d="M1295 250 L1410 335 L1295 420 L1180 335 Z" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M1295 280 L1370 335 L1295 390 L1220 335 Z" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <line x1="1180" y1="445" x2="1410" y2="445" class="dim"/>
+  <text x="1245" y="438" class="small">LWD / H03  = 110 <<</text>
+  <line x1="1468" y1="250" x2="1468" y2="420" class="dim"/>
+  <text x="1485" y="342" class="small" transform="rotate(90 1485 342)">?@>A25B ~32 <<</text>
+  <text x="1145" y="488" class="small">!25B>2>9 ?@>5< B8?>2>9: >:>;> 32 x 85 <<*</text>
+  <text x="1145" y="515" class="small">>40G0 ;8AB0  = 8 <<</text>
+  <text x="1145" y="542" class="small">KBO6:0 70 E>4  = 12,5 <<</text>
+
+  <!-- Notes -->
+  <rect x="70" y="825" width="965" height="150" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  <text x="90" y="858" class="small">"5E=8G5A:85 B@51>20=8O 8 ?@8<5G0=8O:</text>
+  <text x="90" y="888" class="tiny">1. @8=OB> ?> =081>;55 @0A?@>AB@0=5==><C A?@02>G=><C A>@B0<5=BC -508: t=5 <<, =8 <<, =110 <<, S=16,8 <<.</text>
+  <text x="90" y="913" class="tiny">2. ;O AISI 316L ?0@0<5B@K OG59:8 4>;6=K 1KBL ?>4B25@645=K ?@>872>48B5;5<: -508 8AB>@8G5A:8 =>@<8@C5BAO 4;O C3;5@>48AB>9 AB0;8.</text>
+  <text x="90" y="938" class="tiny">3. @85=B8@>2>G=0O <0AA0: 21,3 :3/<² 4;O AISI 316L; <0AA0 ;8AB0 1000 x 3000 << >:>;> 64 :3.</text>
+  <text x="90" y="963" class="tiny">4. @545;L=K5 >B:;>=5=8O ?> 3010@8B0<, ?;>A:>AB=>AB8, 70CA5=F0< 8 :@><:0< A>3;0A>20BL ?> "#/:>=B@0:BC.</text>
+
+  <!-- Title block -->
+  <rect x="1055" y="780" width="475" height="195" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <line x1="1055" y1="825" x2="1530" y2="825" class="thin"/>
+  <line x1="1055" y1="870" x2="1530" y2="870" class="thin"/>
+  <line x1="1055" y1="915" x2="1530" y2="915" class="thin"/>
+  <line x1="1190" y1="780" x2="1190" y2="975" class="thin"/>
+  <text x="1070" y="810" class="tiny">08<5=>20=85</text>
+  <text x="1205" y="810" class="tiny">8AB -508 1000x3000</text>
+  <text x="1070" y="855" class="tiny">0B5@80;</text>
+  <text x="1205" y="855" class="tiny">AISI 316L / EN 1.4404</text>
+  <text x="1070" y="900" class="tiny">0AHB01</text>
+  <text x="1205" y="900" class="tiny">#A;>2=K9</text>
+  <text x="1070" y="945" class="tiny">8AB</text>
+  <text x="1205" y="945" class="tiny">1 / 1</text>
+
+  <text x="70" y="1010" class="tiny">*  07<5@ A25B>2>3> ?@>5<0 32 x 85 << ?@82545= :0: @0A?@>AB@0=5==>5 A?@02>G=>5 7=0G5=85 4;O -508; ?@8 70:C?:5 C:07K20BL B@51C5<K9 AB0=40@B/"# ?@>872>48B5;O.</text>
+</svg>
