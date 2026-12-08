@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Гайка шлицевая DN80 DIN 11851 — AISI 316L</title>
+  <style>
+    :root {
+      --bg: #f3f1ec;
+      --ink: #1a1a1a;
+      --muted: #5a5a5a;
+      --paper: #ffffff;
+      --line: #d0cdc4;
+      --accent: #1f4d3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 20% 0%, #e8e4da 0%, transparent 50%),
+        radial-gradient(ellipse at 90% 20%, #ddd8ce 0%, transparent 40%),
+        var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 20px 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+      letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+    .sub { margin: 0; color: var(--muted); font-size: 0.95rem; max-width: 62ch; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    button, a.btn {
+      appearance: none;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      color: var(--ink);
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    button:hover, a.btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 8px 20px 40px;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      overflow: auto;
+    }
+    .sheet object, .sheet img, .sheet svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 28px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { width: 38%; color: var(--muted); font-weight: 500; }
+    tr:last-child th, tr:last-child td { border-bottom: 0; }
+    footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media print {
+      body { background: #fff; }
+      header .actions, footer { display: none; }
+      .sheet { border: 0; }
+      main { padding: 0; max-width: none; }
+      table { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Гайка шлицевая DN80 · DIN 11851 · AISI 316L</h1>
+    <p class="sub">
+      Чертёж круглой шлицевой гайки молочной арматуры. Резьба Rd 110×1/4″
+      (не метрическая M80 — обозначение соответствует DN80).
+    </p>
+    <div class="actions">
+      <button type="button" onclick="window.print()">Печать / PDF</button>
+      <a class="btn" href="./гайка-шлицевая-DN80-AISI316L.svg" download>Скачать SVG</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="sheet">
+      <img src="./гайка-шлицевая-DN80-AISI316L.svg" alt="Чертёж гайки шлицевой DIN 11851 DN80 AISI 316L" />
+    </div>
+
+    <table>
+      <tbody>
+        <tr><th>Обозначение</th><td>DIN11851-DN80-NUT-316L</td></tr>
+        <tr><th>Стандарт</th><td>DIN 11851 (молочная / пищевая арматура)</td></tr>
+        <tr><th>Номинал</th><td>DN80</td></tr>
+        <tr><th>Резьба</th><td>Rd 110 × 1/4″ (DIN 405), шаг 6,350 мм, угол профиля 30°</td></tr>
+        <tr><th>Ø наружный (ØC)</th><td>127 мм</td></tr>
+        <tr><th>Ø отверстия (ØA)</th><td>94 мм</td></tr>
+        <tr><th>Высота (L)</th><td>29 мм</td></tr>
+        <tr><th>Шлицы</th><td>6 (равномерно; у части производителей 4)</td></tr>
+        <tr><th>Материал</th><td>AISI 316L / EN 1.4404</td></tr>
+        <tr><th>Давление (тип.)</th><td>PN 25</td></tr>
+        <tr><th>Шероховатость</th><td>Ra ≤ 0,8 мкм (гигиенический контакт)</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    Размеры по каталогам DIN13R / DIN 11851. Перед изготовлением сверить с актуальной редакцией DIN и чертежом поставщика.
+  </footer>
+</body>
+</html>
